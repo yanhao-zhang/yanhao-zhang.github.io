@@ -36,7 +36,9 @@ Email: [zyhhog@163.com](mailto:zyhhog@163.com) · [WordPress](https://yanhaozhan
 
 <span id="honors"></span>
 ## Selected Honors
-
+- *2026* Outstanding Paper Award (Main Track: Multimedia Generative and Foundation Models) at ACM MM 2026 for our paper "PanelLayout: Story-Aware Hierarchical Panel Layout Generation via Synchronized Diffusion" (Top ~5% of accepted papers).
+- *2025* OPPO Annual Star of the Year 2025
+- *2023* Best Paper Award, 1st Workshop on New Ideas in Vision Transformers (NIVT) at ICCV 2023, for "All-pairs Consistency Learning for Weakly Supervised Semantic Segmentation"
 - *2016* National Development Bank Innovation Team
 - *2015* National Scholarship
 - *2015* Huawei Scholarship
