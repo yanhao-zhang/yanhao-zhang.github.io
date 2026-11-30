@@ -21,13 +21,13 @@ Email: [zyhhog@163.com](mailto:zyhhog@163.com) · [WordPress](https://yanhaozhan
 
 [2026.5]. Our paper [MergeTok](https://arxiv.org/abs/2605.30904) is available on arXiv. Thanks to all my collaborators!
 
-[2026]. Our paper [OASIS](https://arxiv.org/abs/2604.17052) was accepted to **CVPR 2026**. [Code](https://github.com/Solus-sano/OASIS). Thanks to all my collaborators!
+[2026.5]. Our paper [OASIS](https://arxiv.org/abs/2604.17052) was accepted to **CVPR 2026**. [Code](https://github.com/Solus-sano/OASIS). Thanks to all my collaborators!
 
-[2026]. Our paper [Thinking in Streaming Video](https://arxiv.org/abs/2603.12938) was accepted to **ECCV 2026**. [Code and project](https://github.com/CASIA-IVA-Lab/ThinkStream). Thanks to all my collaborators!
+[2026.4]. Our paper [Thinking in Streaming Video](https://arxiv.org/abs/2603.12938) was accepted to **ECCV 2026**. [Code and project](https://github.com/CASIA-IVA-Lab/ThinkStream). Thanks to all my collaborators!
 
-[2026]. Our papers [Mobile-Agent-RAG](https://arxiv.org/abs/2511.12254) and [OwlCap](https://arxiv.org/abs/2508.18634) were accepted to **AAAI 2026**. [Mobile-Agent-RAG project](https://george13zyx.github.io/projects/mar/) · [Mobile-Agent-RAG code](https://github.com/george13zyx/MAR) · [OwlCap code](https://github.com/clzhongg/OwlCap). Thanks to all my collaborators!
+[2026.2]. Our papers [Mobile-Agent-RAG](https://arxiv.org/abs/2511.12254) and [OwlCap](https://arxiv.org/abs/2508.18634) were accepted to **AAAI 2026**. [Mobile-Agent-RAG project](https://george13zyx.github.io/projects/mar/) · [Mobile-Agent-RAG code](https://github.com/george13zyx/MAR) · [OwlCap code](https://github.com/clzhongg/OwlCap). Thanks to all my collaborators!
 
-[2022.7]. Joined **OPPO AI Center** to work on multimodal models and AI agents.
+[2024.1]. Joined **OPPO AI Center** to work on multimodal models and AI agents.
 
 <span id="publications"></span>
 ## Select Recent Publication
